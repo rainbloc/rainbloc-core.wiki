@@ -20,7 +20,7 @@ Before you starting with our RainBLoC, We suggesting You to use Visual Code Stud
 
 ## \# How to get started with RainBloc
 
-We will not explain further about how you start/install your flutter. If you need this kind of installation information you can check it in here [Flutter Installation](https://flutter.dev/docs/get-started/install)
+We will not explain further about how you start/install your flutter. If you need some of Flutter installation information , you can check it in here [Flutter Installation](https://flutter.dev/docs/get-started/install)
 
 If you finish your flutter installation you can go trough for the next step.
 
