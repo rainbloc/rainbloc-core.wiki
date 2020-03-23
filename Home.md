@@ -4,7 +4,7 @@
 
 # RainBLoC
 
-Welcome to **RainBLoC** Project. Rain bloc is the Flutter BLoC Architecture Starter Kit to make you starting development Mobile Application faster using Flutter.
+Welcome to **RainBLoC** Project. RainBLoC is the Flutter BLoC Architecture Starter Kit to make you starting development Mobile Application faster using Flutter.
 
 ## \# Suggested IDE : Visual Studio Code
 Before you starting with our RainBLoC, We suggesting You to use Visual Code Studio (VCS) as your IDE. Below are usefull Plugins/extensions for your VCS Flutter development:
