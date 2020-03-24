@@ -2,6 +2,10 @@
   <img src="https://i.imgur.com/EbGpvGO.png">
 </p>
 
+| | |
+|-|-|
+| Version | 0.0.1-beta
+
 # RainBLoC
 
 Welcome to **RainBLoC** Project. RainBLoC is the Flutter BLoC Architecture Starter Kit to boost your development Mobile Application faster with Flutter.
