@@ -10,6 +10,8 @@ We are using flutter_launcher_icons. Let's take a look in our ```pubspec.yml``` 
 
 #### ~Step 1, Create app launcher adaptive icon images(png).
 
+***
+
 I suggest you to implement adaptive icon for your app launcher icon. See below guidelines to make your app launcher icon.
 
 * [Adaptive Icon](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive)
@@ -30,6 +32,8 @@ And then you need to save your png's files in ```assets/launcher/```.
 
 #### ~Step 2,implement the launcher
 
+***
+
 
 Run the codes below
 ```
@@ -39,6 +43,8 @@ flutter packages pub run flutter_launcher_icons:main
 it will replace IOS and Android Launcher Icon
 
 #### ~Step 3,Run your application
+
+***
 
 ``` flutter run ```
 
