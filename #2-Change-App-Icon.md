@@ -1,4 +1,3 @@
-## 2 Change App Icon
 How to change App Icon, 
 It was easy to change App Icon.
 
