@@ -1,7 +1,7 @@
 How to change App Icon, 
 It was easy to change App Icon.
 
-We are using flutter_launcher_icons. Let's take a look in our ```pubspec.yml``` under **_dev_dependencies_** we have _**flutter_launcher_icons**_. This plugin will help to us to change the App Icon.
+We are using flutter_launcher_icons. Let's take a look in our ```pubspec.yml``` under **_dev_dependencies_** we have _**flutter_launcher_icons**_. This plugin will help us to change the App Launcher Icon.
 
 <img src="https://i.imgur.com/DvPhAqf.png" width="375"/>
 
