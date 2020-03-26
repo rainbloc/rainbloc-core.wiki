@@ -54,7 +54,8 @@ or if you want to using VCS see the screenshoot below:
 
 ---
 Now lets learn more about RainBLoC
-- RainBLoC Architecture
+- [#1 RainBLoC Architecture](https://github.com/rainbloc/rainbloc-core/wiki/%231-RainBLoc-Architecture)
+- [#2 Change App Icon](https://github.com/rainbloc/rainbloc-core/wiki/%232-Change-App-Icon)
 - Call REST API
 - Using Local Storage
 - Use Available Widget
